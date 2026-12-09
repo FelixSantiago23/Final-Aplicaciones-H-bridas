@@ -10,7 +10,7 @@ administrar (alta, edición y baja) clubes y jugadores.
 |-------|-------|------|
 | Frontend (React) | Vercel | https://parcial2-hibridas.vercel.app |
 | Backend (API REST) | Render | https://parcial2-hibridas.onrender.com/api/clubes |
-| Base de datos | MongoDB Atlas | -
+| Base de datos | MongoDB Atlas | 
 
 El plan gratuito de Render apaga el servidor tras un rato sin uso: la primera carga puede tardar alrededor de un minuto.
 
